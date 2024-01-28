@@ -23,8 +23,7 @@ After=qbittorrent-nox.service
 [Service]
 Type=simple
 Restart=always
-WorkingDirectory=%h/.config/qBittorrent-ClientBlocker/
-ExecStart=/usr/local/bin/qBittorrent-ClientBlocker
+ExecStart=/bin/sh -c "/usr/bin/cd ~%u/.config/qBittorrent-ClientBlocker/ && /usr/local/bin/qBittorrent-ClientBlocker"
 
 [Install]
 WantedBy=multi-user.target
