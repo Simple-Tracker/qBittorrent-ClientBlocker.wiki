@@ -5,6 +5,7 @@
 2. 重载 Systemd Daemon 以识别新服务: ```systemctl daemon-reload```;
 3. 启动服务: ```systemctl start qbittorrent-clientblocker.service```;
 4. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker.service```;
+
 若以 普通 用户运行, 则:
 1. 放入 /etc/systemd/user/ 或 ~/.local/share/systemd/user/ 下;
 2. 重载 Systemd Daemon 以识别新服务: ```systemctl --user daemon-reload```;
@@ -32,7 +33,7 @@ WantedBy=multi-user.target
 1. 放入 /etc/systemd/system/ 下;
 2. 重载 Systemd Daemon 以识别新服务: ```systemctl daemon-reload```;
 3. 启动服务: ```systemctl start qbittorrent-clientblocker@实例.service```;
-4. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker.service```;
+4. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker@实例.service```;
 
 qbittorrent-clientblocker(at).service (替换 (at) 为 @)
 ```
