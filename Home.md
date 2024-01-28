@@ -11,9 +11,26 @@ After=qbittorrent-nox.service
 [Service]
 Type=simple
 Restart=always
-PrivateTmp=false
-User=root
-ExecStart=/bin/sh -c "cd /root/qBCB && /root/qBCB/qBittorrent-ClientBlocker"
+User=%I
+WorkingDirectory=/home/%I/.config/qBittorrent-ClientBlocker/
+ExecStart=/usr/local/bin/qBittorrent-ClientBlocker -c /home/%I/.config/qBittorrent-ClientBlocker/config.json
+
+[Install]
+WantedBy=multi-user.target
+
+qBittorrent-ClientBlocker@.service
+```
+[Unit]
+Description=qBittorrent-ClientBlocker service
+Wants=network-online.target
+After=qbittorrent-nox.service
+
+[Service]
+Type=simple
+Restart=always
+User=%I
+WorkingDirectory=/home/%I/.config/qBittorrent-ClientBlocker/
+ExecStart=/usr/local/bin/qBittorrent-ClientBlocker -c /home/%I/.config/qBittorrent-ClientBlocker/config.json
 
 [Install]
 WantedBy=multi-user.target
