@@ -1,4 +1,5 @@
 ## Systemd
+以下服务均假定程序位于 /usr/local/bin/qBittorrent-ClientBlocker 下.
 ### 普通服务
 若以 Root 用户运行, 则:
 1. 放入 /etc/systemd/system/ (全局系统服务) 下;
