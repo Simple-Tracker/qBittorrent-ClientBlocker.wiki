@@ -17,8 +17,9 @@ ExecStart=/usr/local/bin/qBittorrent-ClientBlocker -c /home/%I/.config/qBittorre
 
 [Install]
 WantedBy=multi-user.target
+```
 
-qBittorrent-ClientBlocker@.service
+qBittorrent-ClientBlocker@.service (Thanks @amefs https://github.com/Simple-Tracker/qBittorrent-ClientBlocker/issues/9)
 ```
 [Unit]
 Description=qBittorrent-ClientBlocker service
