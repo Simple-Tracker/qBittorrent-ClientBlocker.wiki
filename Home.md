@@ -1,7 +1,7 @@
 Welcome to the qBittorrent-ClientBlocker wiki!
 
 ### Systemd
-qBittorrent-ClientBlocker.service
+qbittorrent-clientblocker.service
 ```
 [Unit]
 Description=qBittorrent-ClientBlocker service
@@ -19,7 +19,7 @@ ExecStart=/usr/local/bin/qBittorrent-ClientBlocker -c /home/%I/.config/qBittorre
 WantedBy=multi-user.target
 ```
 
-qBittorrent-ClientBlocker(at).service (Replace (at) to @, Thanks @amefs [#9](https://github.com/Simple-Tracker/qBittorrent-ClientBlocker/issues/9))
+qbittorrent-clientblocker(at).service (Replace (at) to @, Thanks @amefs [#9](https://github.com/Simple-Tracker/qBittorrent-ClientBlocker/issues/9))
 ```
 [Unit]
 Description=qBittorrent-ClientBlocker service
