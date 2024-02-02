@@ -34,7 +34,7 @@ WantedBy=multi-user.target
 ### 实例化服务
 1. 放入 /etc/systemd/system/ (全局系统服务) 下;
 2. 重载 Systemd Daemon 以识别新服务: ```systemctl daemon-reload```;
-3. 新建文件夹并修改配置 (若有需要): ```mkdir -p /etc/qBittorrent-ClientBlocker/实例名/```;
+3. 新建文件夹并修改配置 (若有需要): ```mkdir -p /etc/qBittorrent-ClientBlocker/实例/```;
 4. 启动服务: ```systemctl start qbittorrent-clientblocker@实例.service```;
 5. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker@实例.service```;
 
