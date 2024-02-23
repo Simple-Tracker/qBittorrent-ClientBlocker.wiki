@@ -1,7 +1,7 @@
 以下服务均假定程序位于 /usr/local/bin/qBittorrent-ClientBlocker 下.
 ## LaunchAgent (macOS)
 1. 放入 ~/Library/LaunchAgents (用户 Agent, 只在当前用户登录时运行) 下;
-2. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~%u/.config/qBittorrent-ClientBlocker/```;
+2. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~/.config/qBittorrent-ClientBlocker/```;
 3. 在需要时启动服务: ```launchctl load ~/Library/LaunchAgents/com.SimpleTracker.qBittorrent-ClientBlocker.plist```;
 4. 为服务设置开机自启 (可选, 不推荐): 将 plist 内的 ```RunAtLoad``` 修改为 ```true```;
 
