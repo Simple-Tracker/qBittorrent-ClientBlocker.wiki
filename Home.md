@@ -11,20 +11,20 @@ com.SimpleTracker.qBittorrent-ClientBlocker.plist
 <!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
   <dict>
-    <key>Label</key>
-    <string>com.SimpleTracker.qBittorrent-ClientBlocker</string>
-    <key>RunAtLoad</key>
-    <false/>
-    <key>KeepAlive</key>
-    <true/>
-    <key>ProcessType</key>
-    <string>Background</string>
-    <key>ProgramArguments</key>
-    <array>
-        <string>/usr/local/bin/qBittorrent-ClientBlocker</string>
-    </array>
-    <key>WorkingDirectory</key>
-    <string>~/.config/qBittorrent-ClientBlocker</string>
+	<key>Label</key>
+	<string>com.SimpleTracker.qBittorrent-ClientBlocker</string>
+	<key>RunAtLoad</key>
+	<false/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/qBittorrent-ClientBlocker</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>~/.config/qBittorrent-ClientBlocker</string>
   </dict>
 </plist>
 ```
