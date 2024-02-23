@@ -34,14 +34,14 @@ com.SimpleTracker.qBittorrent-ClientBlocker.plist
 若以 Root 用户运行, 则:
 1. 放入 /etc/systemd/system/ (全局系统服务) 下;
 2. 重载 Systemd Daemon 以识别新服务: ```systemctl daemon-reload```;
-3. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~%u/.config/qBittorrent-ClientBlocker/```;
+3. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~/.config/qBittorrent-ClientBlocker/```;
 4. 启动服务: ```systemctl start qbittorrent-clientblocker.service```;
 5. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker.service```;
 
 若以 普通 用户运行, 则:
 1. 放入 /etc/systemd/user/ (全局用户服务) 或 ~/.local/share/systemd/user/ (单用户服务) 下;
 2. 重载 Systemd Daemon 以识别新服务: ```systemctl --user daemon-reload```;
-3. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~%u/.config/qBittorrent-ClientBlocker/```;
+3. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~/.config/qBittorrent-ClientBlocker/```;
 4. 在需要时启动服务: ```systemctl --user start qbittorrent-clientblocker.service```;
 5. 为服务设置开机自启 (可选): ```systemctl --user enable qbittorrent-clientblocker.service```;
 
