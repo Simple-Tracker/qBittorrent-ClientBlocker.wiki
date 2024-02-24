@@ -22,6 +22,7 @@ com.SimpleTracker.qBittorrent-ClientBlocker.plist
 		<key>ProgramArguments</key>
 		<array>
 			<string>/usr/local/bin/qBittorrent-ClientBlocker</string>
+			<string>--nochdir</string>
 		</array>
 		<key>WorkingDirectory</key>
 		<string>~/.config/qBittorrent-ClientBlocker</string>
@@ -55,7 +56,7 @@ After=qbittorrent-nox.service
 [Service]
 Type=simple
 Restart=always
-ExecStart=/bin/sh -c "/usr/bin/cd ~%u/.config/qBittorrent-ClientBlocker/ && /usr/local/bin/qBittorrent-ClientBlocker"
+ExecStart=/bin/sh -c "/usr/bin/cd ~%u/.config/qBittorrent-ClientBlocker/ && /usr/local/bin/qBittorrent-ClientBlocker --nochdir"
 
 [Install]
 WantedBy=multi-user.target
@@ -80,7 +81,7 @@ Type=simple
 Restart=always
 User=%i
 WorkingDirectory=/etc/qBittorrent-ClientBlocker/%i/
-ExecStart=/usr/local/bin/qBittorrent-ClientBlocker
+ExecStart=/usr/local/bin/qBittorrent-ClientBlocker --nochdir
 
 [Install]
 WantedBy=multi-user.target
