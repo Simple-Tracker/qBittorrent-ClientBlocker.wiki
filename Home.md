@@ -61,7 +61,7 @@ Restart=always
 ExecStart=/bin/sh -c "/bin/cd ~%u/.config/qBittorrent-ClientBlocker/ && /usr/local/bin/qBittorrent-ClientBlocker --nochdir"
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 ```
 
 ### 实例化服务
@@ -86,7 +86,7 @@ WorkingDirectory=/etc/qBittorrent-ClientBlocker/%i/
 ExecStart=/usr/local/bin/qBittorrent-ClientBlocker --nochdir
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 ```
 
 Thanks [@amefs](https://github.com/amefs) [#9](https://github.com/Simple-Tracker/qBittorrent-ClientBlocker/issues/9)
