@@ -1,5 +1,5 @@
 # 服务
-以下服务均假定程序位于 /usr/local/bin/qBittorrent-ClientBlocker 下.
+以下服务仅供参考, 且均假定程序位于 /usr/local/bin/qBittorrent-ClientBlocker 下.
 
 ## LaunchAgent (macOS, 未经测试)
 1. 修改 example 为你的用户名, 并放入 ~/Library/LaunchAgents (用户 Agent, 只在当前用户登录时运行) 下;
