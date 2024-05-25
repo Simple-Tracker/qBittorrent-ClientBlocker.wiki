@@ -58,7 +58,7 @@ After=qbittorrent-nox.service
 [Service]
 Type=simple
 Restart=always
-ExecStart=/bin/sh -c "/bin/cd ~%u/.config/qBittorrent-ClientBlocker/ && /usr/local/bin/qBittorrent-ClientBlocker --nochdir"
+ExecStart=/bin/sh -c "cd ~%u/.config/qBittorrent-ClientBlocker/ && /usr/local/bin/qBittorrent-ClientBlocker --nochdir"
 
 [Install]
 WantedBy=default.target
