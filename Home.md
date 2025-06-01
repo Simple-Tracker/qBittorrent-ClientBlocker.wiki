@@ -1,11 +1,12 @@
 # 服务
-以下服务仅供参考, 且均假定程序位于 /usr/local/bin/qBittorrent-ClientBlocker 下.
+以下服务仅供参考, 且均假定程序位于 /usr/local/bin/qBittorrent-ClientBlocker 并具有可执行权限 +x.
 
 ## LaunchAgent (macOS, 未经测试)
 1. 修改 example 为你的用户名, 并放入 ~/Library/LaunchAgents (用户 Agent, 只在当前用户登录时运行) 下;
 2. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~/.config/qBittorrent-ClientBlocker/```;
 3. 在需要时启动服务: ```launchctl load ~/Library/LaunchAgents/com.SimpleTracker.qBittorrent-ClientBlocker.plist```;
 4. 为服务设置开机自启 (可选, 不推荐): 将 plist 内的 ```RunAtLoad``` 修改为 ```true```;
+5. 检查运行状态: ```launchctl list com.SimpleTracker.qBittorrent-ClientBlocker | grep -i pid```;
 
 com.SimpleTracker.qBittorrent-ClientBlocker.plist
 ```
@@ -40,6 +41,7 @@ com.SimpleTracker.qBittorrent-ClientBlocker.plist
 3. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~/.config/qBittorrent-ClientBlocker/```;
 4. 在需要时启动服务: ```systemctl start qbittorrent-clientblocker.service```;
 5. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker.service```;
+6. 检查运行状态: ```systemctl status qbittorrent-clientblocker.service```'
 
 若以 普通 用户运行, 则:
 1. 放入 /etc/systemd/user/ (全局用户服务) 或 ~/.local/share/systemd/user/ (单用户服务) 下;
@@ -47,6 +49,7 @@ com.SimpleTracker.qBittorrent-ClientBlocker.plist
 3. 新建文件夹并修改配置 (若有需要): ```mkdir -p ~/.config/qBittorrent-ClientBlocker/```;
 4. 在需要时启动服务: ```systemctl --user start qbittorrent-clientblocker.service```;
 5. 为服务设置开机自启 (可选): ```systemctl --user enable qbittorrent-clientblocker.service```;
+6. 检查运行状态: ```systemctl --user status qbittorrent-clientblocker.service```'
 
 qbittorrent-clientblocker.service  
 ```
@@ -70,6 +73,7 @@ WantedBy=default.target
 3. 新建文件夹并修改配置 (若有需要): ```mkdir -p /etc/qBittorrent-ClientBlocker/实例/```;
 4. 在需要时启动服务: ```systemctl start qbittorrent-clientblocker@实例.service```;
 5. 为服务设置开机自启 (可选): ```systemctl enable qbittorrent-clientblocker@实例.service```;
+6. 检查运行状态: ```systemctl status qbittorrent-clientblocker@实例.service```'
 
 qbittorrent-clientblocker(at).service (替换 (at) 为 @)
 ```
